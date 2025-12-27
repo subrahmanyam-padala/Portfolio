@@ -61,7 +61,7 @@ const ResumeSection = () => {
               className="flex flex-col sm:flex-row items-center justify-center gap-4"
             >
               <motion.a
-                href="https://drive.google.com/file/d/1de-NhJd-kYXYjz86D-z_d6EO0kng2XK6/view?usp=drivesdk"
+                href="https://drive.google.com/file/d/1Mm_vc4owv6MP70j7NL7G1HGSdfuPiUdX/view?usp=drivesdk"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="glow-button flex items-center gap-3 text-lg px-8 py-4"
@@ -73,7 +73,7 @@ const ResumeSection = () => {
               </motion.a>
 
               <motion.a
-                href="https://drive.google.com/file/d/1de-NhJd-kYXYjz86D-z_d6EO0kng2XK6/view?usp=drivesdk"
+                href="https://drive.google.com/file/d/1Mm_vc4owv6MP70j7NL7G1HGSdfuPiUdX/view?usp=drivesdk"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="glow-button-outline flex items-center gap-3 px-8 py-4"
