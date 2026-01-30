@@ -1,6 +1,6 @@
 import { motion, useInView } from 'framer-motion';
 import { useRef } from 'react';
-import { Award, ExternalLink, Medal, Trophy, Star } from 'lucide-react';
+import { Award, ExternalLink, Star } from 'lucide-react';
 
 const achievements = [
   {
@@ -9,7 +9,7 @@ const achievements = [
     issuer: 'IBM SkillsBuild',
     date: '2025',
     icon: Award,
-    link: 'https://www.credly.com/badges/702482ee-cca8-4d8b-972c-75b8a4dfdec3/public_url',
+    link: 'https://drive.google.com/file/d/1nIPywqGEmeG5CKwIbwOO9hA18AN9cn9B/view?usp=drivesdk',
     color: 'from-orange-500/20 to-yellow-500/20',
   },
   {
@@ -27,26 +27,18 @@ const achievements = [
     issuer: 'JNTU-GV',
     date: '2025',
     icon: Award,
-    link: '#',
+    link: 'https://drive.google.com/file/d/1Ip7SdMlgMkLdcLD-89sLD4yxIqtUL4qa/view?usp=drivesdk',
     color: 'from-yellow-500/20 to-orange-500/20',
   },
   {
     id: 4,
-    title: '100 Days of Code',
+    title: 'Career Essentials in Generative AI byMicrosoft and LinkedIn',
     issuer: 'Self-Challenge',
     date: '2025',
     icon: Star,
-    link: '#',
+    link: 'https://drive.google.com/file/d/138xOWyNBCLRremSQ3exrXNxOjotXUcgQ/view?usp=drivesdk',
     color: 'from-purple-500/20 to-pink-500/20',
   },
-];
-
-const certifications = [
-  'Data Structures',
-  'Responsive Web Design',
-  'React - The Complete Guide',
-  'C programing',
-  'MongoDB',
 ];
 
 const AchievementsSection = () => {
@@ -71,7 +63,7 @@ const AchievementsSection = () => {
         </motion.div>
 
         {/* Main Achievements */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
           {achievements.map((achievement, index) => (
             <motion.a
               key={achievement.id}
@@ -83,41 +75,24 @@ const AchievementsSection = () => {
               transition={{ duration: 0.5, delay: index * 0.1 }}
               className="glass-card-hover p-6 text-center group"
             >
-              <div className={`w-16 h-16 mx-auto mb-4 rounded-2xl bg-gradient-to-br ${achievement.color} flex items-center justify-center`}>
+              <div
+                className={`w-16 h-16 mx-auto mb-4 rounded-2xl bg-gradient-to-br ${achievement.color} flex items-center justify-center`}
+              >
                 <achievement.icon className="w-8 h-8 text-foreground" />
               </div>
               <h3 className="font-bold mb-2 group-hover:text-primary transition-colors">
                 {achievement.title}
               </h3>
-              <p className="text-sm text-muted-foreground mb-1">{achievement.issuer}</p>
-              <p className="text-xs text-primary font-mono">{achievement.date}</p>
+              <p className="text-sm text-muted-foreground mb-1">
+                {achievement.issuer}
+              </p>
+              <p className="text-xs text-primary font-mono">
+                {achievement.date}
+              </p>
               <ExternalLink className="w-4 h-4 mx-auto mt-4 text-muted-foreground group-hover:text-primary transition-colors" />
             </motion.a>
           ))}
         </div>
-
-        {/* Additional Certifications */}
-        <motion.div
-          initial={{ opacity: 0, y: 40 }}
-          animate={isInView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.6, delay: 0.4 }}
-          className="glass-card p-8"
-        >
-          <h3 className="text-xl font-bold mb-6 text-center">Additional Certifications</h3>
-          <div className="flex flex-wrap justify-center gap-3">
-            {certifications.map((cert, index) => (
-              <motion.span
-                key={cert}
-                initial={{ opacity: 0, scale: 0.8 }}
-                animate={isInView ? { opacity: 1, scale: 1 } : {}}
-                transition={{ duration: 0.3, delay: 0.5 + index * 0.05 }}
-                className="skill-badge"
-              >
-                {cert}
-              </motion.span>
-            ))}
-          </div>
-        </motion.div>
       </div>
     </section>
   );

@@ -21,7 +21,7 @@ const experiences = [
     role: 'Java Developer Intern',
     company: 'FRANQLIN TECH SYSTEMS PVD',
     duration: 'Jan 2024 - Oct 2024',
-    technologies: ['TypeScript', 'JAVA', 'Artificial Intelligence'],
+    technologies: ['JavaScript', 'JAVA', 'Artificial Intelligence'],
     contributions: [
       'Developed responsive web applications for clients using modern web technologies',
   'Implemented Java and Spring Boot based backend services for scalable applications',
@@ -29,19 +29,8 @@ const experiences = [
   'Collaborated with team members to deliver client-focused solutions on time',
     ],
   },
-  {
-    id: 3,
-    role: 'Software Engineering Intern',
-    company: 'Internpe',
-    duration: 'Jan 2023 - May 2023',
-    technologies: ['Python', 'React', 'Docker'],
-    contributions: [
-      'Developed REST APIs for mobile application backend',
-      'Participated in agile sprints and daily standups',
-      'Wrote unit tests achieving 80% code coverage',
-      'Contributed to documentation and knowledge base',
-    ],
-  },
+  
+
 ];
 
 const ExperienceSection = () => {

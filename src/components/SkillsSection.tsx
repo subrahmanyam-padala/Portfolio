@@ -6,10 +6,8 @@ const skillCategories = [
     title: 'Programming Languages',
     skills: [
       { name: 'JavaScript', level: 95 },
-      { name: 'TypeScript', level: 90 },
-      { name: 'Python', level: 85 },
-      { name: 'Java', level: 75 },
-      { name: 'C++', level: 70 },
+      { name: 'Java', level: 85 },
+      { name: 'Python', level: 75 },
       { name: 'SQL', level: 88 },
     ],
     color: 'hsl(185 100% 50%)',
@@ -17,10 +15,10 @@ const skillCategories = [
   {
     title: 'Frontend Technologies',
     skills: [
-      { name: 'React', level: 95 },
-      { name: 'Next.js', level: 88 },
-      { name: 'Vue.js', level: 80 },
-      { name: 'SCSS', level: 85 },
+      { name: 'HTML', level: 95 },
+      { name: 'CSS', level: 88 },
+      { name: 'React', level: 80 },
+   
     ],
     color: 'hsl(263 70% 50%)',
   },
@@ -28,10 +26,7 @@ const skillCategories = [
     title: 'Backend Technologies',
     skills: [
       { name: 'Spring Boot', level: 90 },
-      { name: 'Express.js', level: 88 },
-      { name: 'Django', level: 75 },
       { name: 'FastAPI', level: 80 },
-      { name: 'Node.js', level: 78 },
       { name: 'REST APIs', level: 92 },
     ],
     color: 'hsl(330 100% 60%)',
@@ -39,10 +34,8 @@ const skillCategories = [
   {
     title: 'Databases',
     skills: [
-      { name: 'PostgreSQL', level: 88 },
-      { name: 'MongoDB', level: 85 },
-      { name: 'MySQL', level: 82 },
-      { name: 'Firebase', level: 80 },
+      { name: 'MySQL', level: 88 },
+      { name: 'MongoDB', level: 60 },
     ],
     color: 'hsl(185 100% 50%)',
   },

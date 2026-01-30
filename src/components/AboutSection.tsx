@@ -95,18 +95,7 @@ const AboutSection = () => {
 
               {/* Stats */}
               <div className="grid grid-cols-3 gap-4 mt-8 pt-8 border-t border-border">
-                <div className="text-center">
-                  <div className="text-2xl font-bold text-primary">1+</div>
-                  <div className="text-sm text-muted-foreground">Years Exp</div>
-                </div>
-                <div className="text-center">
-                  <div className="text-2xl font-bold text-primary">10+</div>
-                  <div className="text-sm text-muted-foreground">Projects</div>
-                </div>
-                <div className="text-center">
-                  <div className="text-2xl font-bold text-primary">2+</div>
-                  <div className="text-sm text-muted-foreground">Clients</div>
-                </div>
+                
               </div>
             </div>
           </motion.div>

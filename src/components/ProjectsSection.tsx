@@ -63,7 +63,7 @@ const projects = [
     workflow: 'User browses movies → React frontend sends API request → Spring Boot processes logic → MongoDB stores data → Updated reviews displayed',
     role: 'Full Stack Developer – Built React frontend, designed REST APIs, implemented backend logic, and integrated MongoDB.',
     github: 'https://github.com/subrahmanyam-padala/Movie_Review_API',
-    demo: 'https://ai-content-demo.vercel.app',
+    demo: 'https://movie-review-api1.netlify.app/',
     gradient: 'from-neon-pink/30 via-neon-cyan/20 to-neon-pink/30',
     accentColor: 'hsl(330 100% 60%)',
   },
